@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIS Connect - Mentor Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <main class="page container">
+        <section class="card form-card">
+            <h1 class="page-title">Mentor Profile</h1>
+
+            <form action="/mentors" method="POST" class="form">
+                <div class="form-row">
+                    <label for="field_of_activity">Field of activity</label>
+                    <input id="field_of_activity" name="field_of_activity" type="text" class="input"
+                        placeholder="e.g. Education, Software, Arts" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="years_experience">Years of experience</label>
+                    <input id="years_experience" name="years_experience" type="number" class="input"
+                        min="0" max="80" step="1" placeholder="0" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="available_time">Available time</label>
+                    <select id="available_time" name="available_time" class="select" required>
+                        <option value="" disabled selected>Choose an option</option>
+                        <option value="Weekdays">Weekdays</option>
+                        <option value="Weekends">Weekends</option>
+                        <option value="Evenings">Evenings</option>
+                        <option value="Flexible">Flexible</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="contact_email">Contact email</label>
+                    <input id="contact_email" name="contact_email" type="email" class="input"
+                        placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Save Profile</button>
+                    <a href="mentors.php" class="btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
